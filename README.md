@@ -18,6 +18,4 @@ Repositorio integrativo de prácticas de **Instrumentación Biomédica** (Facult
 
 ## Integrantes del equipo
 
-- [Nombre completo integrante 1] — Módulos ECG y EEG (y estructura del repositorio)
-- [Nombre completo integrante 2] — [Aporte / módulo]
-- [Nombre completo integrante 3] — [Aporte / módulo]
+Díaz de León, A., Guzman, A., Olvera, I.
