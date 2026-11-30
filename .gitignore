@@ -1,0 +1,18 @@
+﻿# Registros fisiológicos crudos y bases externas
+*.acq
+*.cmbl
+*.edf
+*.hea
+*.dat
+data/
+datos/crudos/
+datos/physionet/
+
+# Entornos virtuales y archivos temporales
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+Thumbs.db
