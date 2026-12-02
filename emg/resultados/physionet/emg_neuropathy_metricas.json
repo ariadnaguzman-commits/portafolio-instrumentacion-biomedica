@@ -1,0 +1,40 @@
+{
+  "fs_hz": 4000.0,
+  "duracion_s": 1.99975,
+  "muestras": 8000,
+  "rms": 0.195743311936251,
+  "mav": 0.0864613275207118,
+  "iemg": 0.17292093593966965,
+  "pico_a_pico": 3.620391068960331,
+  "desviacion_estandar": 0.195755183637854,
+  "longitud_forma_onda": 205.1676778857827,
+  "cruces_por_cero": 400,
+  "potencia_espectral_banda": 0.027217456102473062,
+  "banda_potencia_inferior_hz": 20.0,
+  "banda_potencia_superior_hz": 450.0,
+  "frecuencia_media_hz": 195.08047305722846,
+  "frecuencia_mediana_hz": 183.0,
+  "fuente": "PhysioNet emgdb 1.0.0",
+  "registro": "emg_neuropathy",
+  "condicion": "neuropatia",
+  "modalidad": "EMG de aguja",
+  "unidad_senal": "mV",
+  "separacion_mm": null,
+  "ventana_inicio_s": 0.0,
+  "ventana_fin_s": 2.0,
+  "formato_origen": "dat",
+  "pasabanda_hz": [
+    20.0,
+    450.0
+  ],
+  "url_fuente": "https://physionet.org/files/emgdb/1.0.0/emg_neuropathy.txt",
+  "procesamiento": {
+    "highpass_hz": 20.0,
+    "lowpass_hz": 450.0,
+    "notch_hz": null,
+    "envelope_hz": 5.0,
+    "rms_window_ms": 100.0,
+    "power_low_hz": 20.0,
+    "power_high_hz": 450.0
+  }
+}

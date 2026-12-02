@@ -1,0 +1,40 @@
+{
+  "fs_hz": 4000.0,
+  "duracion_s": 1.99975,
+  "muestras": 8000,
+  "rms": 0.04723344466365056,
+  "mav": 0.029361804688517963,
+  "iemg": 0.05872285084113774,
+  "pico_a_pico": 0.5793541865003055,
+  "desviacion_estandar": 0.047236391764561264,
+  "longitud_forma_onda": 34.01126627099056,
+  "cruces_por_cero": 351,
+  "potencia_espectral_banda": 0.0018599399637702694,
+  "banda_potencia_inferior_hz": 20.0,
+  "banda_potencia_superior_hz": 200.0,
+  "frecuencia_media_hz": 83.89011177887122,
+  "frecuencia_mediana_hz": 76.0,
+  "fuente": "PhysioNet emgdb 1.0.0",
+  "registro": "emg_healthy_20-200Hz",
+  "condicion": "sin_enfermedad_neuromuscular",
+  "modalidad": "EMG de aguja",
+  "unidad_senal": "mV",
+  "separacion_mm": null,
+  "ventana_inicio_s": 0.0,
+  "ventana_fin_s": 2.0,
+  "formato_origen": "dat",
+  "pasabanda_hz": [
+    20.0,
+    200.0
+  ],
+  "url_fuente": "https://physionet.org/files/emgdb/1.0.0/emg_healthy.txt",
+  "procesamiento": {
+    "highpass_hz": 20.0,
+    "lowpass_hz": 200.0,
+    "notch_hz": null,
+    "envelope_hz": 5.0,
+    "rms_window_ms": 100.0,
+    "power_low_hz": 20.0,
+    "power_high_hz": 200.0
+  }
+}

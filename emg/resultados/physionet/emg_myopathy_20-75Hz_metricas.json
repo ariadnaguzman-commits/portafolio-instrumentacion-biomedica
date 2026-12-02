@@ -1,0 +1,40 @@
+{
+  "fs_hz": 4000.0,
+  "duracion_s": 1.99975,
+  "muestras": 8000,
+  "rms": 0.03495802980288467,
+  "mav": 0.02534068609941545,
+  "iemg": 0.05067817139805207,
+  "pico_a_pico": 0.27811384287406116,
+  "desviacion_estandar": 0.03496019966292474,
+  "longitud_forma_onda": 14.9537514227015,
+  "cruces_por_cero": 181,
+  "potencia_espectral_banda": 0.0012250610213941034,
+  "banda_potencia_inferior_hz": 20.0,
+  "banda_potencia_superior_hz": 75.0,
+  "frecuencia_media_hz": 45.116275022141856,
+  "frecuencia_mediana_hz": 45.0,
+  "fuente": "PhysioNet emgdb 1.0.0",
+  "registro": "emg_myopathy_20-75Hz",
+  "condicion": "miopatia",
+  "modalidad": "EMG de aguja",
+  "unidad_senal": "mV",
+  "separacion_mm": null,
+  "ventana_inicio_s": 0.0,
+  "ventana_fin_s": 2.0,
+  "formato_origen": "dat",
+  "pasabanda_hz": [
+    20.0,
+    75.0
+  ],
+  "url_fuente": "https://physionet.org/files/emgdb/1.0.0/emg_myopathy.txt",
+  "procesamiento": {
+    "highpass_hz": 20.0,
+    "lowpass_hz": 75.0,
+    "notch_hz": null,
+    "envelope_hz": 5.0,
+    "rms_window_ms": 100.0,
+    "power_low_hz": 20.0,
+    "power_high_hz": 75.0
+  }
+}

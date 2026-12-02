@@ -1,0 +1,7 @@
+tipo,n,inicio_s,fin_s,duracion_s,ventana_sugerida_inicio_s,ventana_sugerida_fin_s,ventana_completa
+reposo,1,0.0,9.048,9.048,0.5,5.5,True
+actividad,1,9.05,22.816,13.765999999999998,10.1,20.1,True
+reposo,2,22.818,28.958,6.139999999999997,23.3,28.3,True
+actividad,2,28.96,41.37,12.409999999999997,30.0,40.0,True
+reposo,3,41.372,48.762004,7.390003999999998,41.9,46.9,True
+actividad,3,48.764,59.998,11.233999999999995,49.8,59.8,True
