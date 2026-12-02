@@ -1,0 +1,53 @@
+{
+  "fuente": "PhysioNet emgdb 1.0.0",
+  "modalidad": "EMG de aguja concéntrica de 25 mm",
+  "musculo": "tibial anterior",
+  "protocolo_del_registro": "dorsiflexión suave del pie contra resistencia y después relajación (descripción de PhysioNet)",
+  "unidad_senal": "mV",
+  "fs_hz": 4000,
+  "formato": "WFDB 16 bits, 10000 adu/mV, cero 0",
+  "ventana_inicio_s": 0.0,
+  "ventana_fin_s": 2.0,
+  "filtro_pasa_altas_hz": 20,
+  "filtro_pasa_bajas_hz": [
+    450,
+    200,
+    75
+  ],
+  "notch_hz": null,
+  "separacion_mm": null,
+  "url_fuente": "https://physionet.org/content/emgdb/1.0.0/",
+  "registros": [
+    {
+      "registro": "emg_healthy",
+      "condicion": "sin_enfermedad_neuromuscular",
+      "muestras": 50860,
+      "duracion_s": 12.715,
+      "edad": 44,
+      "sexo": "M",
+      "diagnostico": "no history of neuromuscular disease",
+      "medicacion": null
+    },
+    {
+      "registro": "emg_myopathy",
+      "condicion": "miopatia",
+      "muestras": 110337,
+      "duracion_s": 27.58425,
+      "edad": 57,
+      "sexo": "M",
+      "diagnostico": "myopathy due to long history of polymostis",
+      "medicacion": "steroids, low-dose methotrexate"
+    },
+    {
+      "registro": "emg_neuropathy",
+      "condicion": "neuropatia",
+      "muestras": 147858,
+      "duracion_s": 36.9645,
+      "edad": 62,
+      "sexo": "M",
+      "diagnostico": "chronic low back pain and neuropathy due to a right L5 radiculopathy",
+      "medicacion": null
+    }
+  ],
+  "observaciones": "Registros disponibles en physio.zip (sin enfermedad neuromuscular, miopatía y neuropatía). La condición de reposo/contracción dentro de la ventana de 2 s no está marcada en la fuente."
+}

@@ -1,0 +1,15 @@
+# Manifiesto de análisis del equipo. Una fila = una ventana analizada.
+# Para agregar datos nuevos (otra separación, otra repetición, reposo de Vernier)
+# basta con copiar el CSV a datos/crudos/ y agregar filas aquí; después ejecute:
+#   python scripts/ejecutar_analisis.py
+# Criterios de selección de ventanas (Arduino): 3 contracciones de 10 s que inician 1 s después de
+# detectar actividad, y 3 reposos de 5 s con 0.5 s de margen respecto a cada transición
+# (ver resultados/calidad/arduino_d20_segmentos.csv).
+nombre,fuente,archivo,sep,decimal,columna_tiempo,columna_senal,unidad,condicion,separacion_mm,codigo_sujeto,inicio_s,fin_s,highpass_hz,lowpass_hz,notch_hz,observacion
+vernier_d20_contraccion_r1,Vernier,datos/crudos/vernier_d20.csv,",",.,Latest: Time (s),Latest: Potential (mV),mV,contraccion,20,S01,0,3,20,75,,Registro completo de 3 s a 200 Hz; canal Potential (crudo); no hay reposo registrado
+arduino_d20_reposo_r1,Arduino,datos/crudos/arduino_d20.csv,",",.,Tiempo_s,Voltaje_V,V,reposo,20,S01,0.5,5.5,20,200,,Reposo 1 de 5 s
+arduino_d20_contraccion_r1,Arduino,datos/crudos/arduino_d20.csv,",",.,Tiempo_s,Voltaje_V,V,contraccion,20,S01,10.1,20.1,20,200,,Contracción 1 de 10 s
+arduino_d20_reposo_r2,Arduino,datos/crudos/arduino_d20.csv,",",.,Tiempo_s,Voltaje_V,V,reposo,20,S01,23.3,28.3,20,200,,Reposo 2 de 5 s
+arduino_d20_contraccion_r2,Arduino,datos/crudos/arduino_d20.csv,",",.,Tiempo_s,Voltaje_V,V,contraccion,20,S01,30.0,40.0,20,200,,Contracción 2 de 10 s
+arduino_d20_reposo_r3,Arduino,datos/crudos/arduino_d20.csv,",",.,Tiempo_s,Voltaje_V,V,reposo,20,S01,41.9,46.9,20,200,,Reposo 3 de 5 s
+arduino_d20_contraccion_r3,Arduino,datos/crudos/arduino_d20.csv,",",.,Tiempo_s,Voltaje_V,V,contraccion,20,S01,49.8,59.8,20,200,,Contracción 3 de 10 s

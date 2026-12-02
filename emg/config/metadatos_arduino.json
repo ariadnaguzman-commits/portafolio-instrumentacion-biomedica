@@ -1,0 +1,75 @@
+{
+  "codigo_sujeto": "S01",
+  "fuente": "Arduino",
+  "modelo": "Arduino Uno",
+  "musculo": null,
+  "postura": null,
+  "condicion": "reposo y contraccion (3 + 3 en un registro de 60 s)",
+  "separacion_mm": 20,
+  "orientacion_electrodos": null,
+  "referencia": null,
+  "unidad_senal": "V (voltaje en A0 = codigo ADC * 5 / 1023)",
+  "modulo_emg": null,
+  "alimentacion_modulo_v_pos": null,
+  "alimentacion_modulo_v_neg": null,
+  "acoplador_opamp": null,
+  "r_in_etapa1_ohm": null,
+  "r_f_etapa1_ohm": null,
+  "ganancia_etapa1": null,
+  "r_in_etapa2_ohm": null,
+  "r_f_etapa2_ohm": null,
+  "ganancia_etapa2": null,
+  "ganancia_total_acoplador": null,
+  "sig_min_v": null,
+  "sig_max_v": null,
+  "salida_acoplador_min_v": null,
+  "salida_acoplador_max_v": null,
+  "tarjeta_adc": "Arduino Uno, entrada A0",
+  "resolucion_adc_bits": 10,
+  "vref_adc_v": 5.0,
+  "fs_hz": 500,
+  "filtro_pasa_altas_hz": 20,
+  "filtro_pasa_bajas_hz": 200,
+  "notch_hz": null,
+  "ventana_inicio_s": null,
+  "ventana_fin_s": null,
+  "observaciones": "La referencia del ADC (5.0 V) es nominal, no medida. Los filtros son de procesamiento (Butterworth de orden 4, fase cero), no de hardware. No se registraron músculo, postura, carga ni datos de la interfaz entre el módulo y A0.",
+  "ventanas_analizadas": [
+    {
+      "nombre": "arduino_d20_reposo_r1",
+      "condicion": "reposo",
+      "inicio_s": 0.5,
+      "fin_s": 5.5
+    },
+    {
+      "nombre": "arduino_d20_contraccion_r1",
+      "condicion": "contraccion",
+      "inicio_s": 10.1,
+      "fin_s": 20.1
+    },
+    {
+      "nombre": "arduino_d20_reposo_r2",
+      "condicion": "reposo",
+      "inicio_s": 23.3,
+      "fin_s": 28.3
+    },
+    {
+      "nombre": "arduino_d20_contraccion_r2",
+      "condicion": "contraccion",
+      "inicio_s": 30.0,
+      "fin_s": 40.0
+    },
+    {
+      "nombre": "arduino_d20_reposo_r3",
+      "condicion": "reposo",
+      "inicio_s": 41.9,
+      "fin_s": 46.9
+    },
+    {
+      "nombre": "arduino_d20_contraccion_r3",
+      "condicion": "contraccion",
+      "inicio_s": 49.8,
+      "fin_s": 59.8
+    }
+  ]
+}
